@@ -1,4 +1,4 @@
-BURPSUITE(XML PAYLOAD ATTECK)
+DAY 2 : BURPSUITE(XML PAYLOAD ATTECK)
 
 STEP 1: Open the linux firebox and search the XML payload github and copy the link
 STEP 2: Open the linux and using gitclone paste the link and install it 
